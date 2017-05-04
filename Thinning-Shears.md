@@ -1,0 +1,1 @@
+In search of shears that are easy to control, balance and provide comfort? Nothing is better than **[Thinning Shears](https://www.lashear.com/)** from LA Shear. We are an ultimate one stop shop for hairstylists. Whether you need scissors, brush, combs, blow dryer or clips, our store have something for everyone.

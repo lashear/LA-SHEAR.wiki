@@ -1,0 +1,1 @@
+Need best brushes to add in your hairdressing tool collection? Think no further and settle on **[YS Park Brushes](https://www.lashear.com/brushes-shop)** from LA Shear. Known for great extensions and ultimate detangler, this brush gives a smooth flow in your hairdressing work. So, visit lashear.com now to buy.
